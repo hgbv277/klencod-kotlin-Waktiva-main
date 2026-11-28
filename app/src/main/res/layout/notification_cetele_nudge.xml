@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The prayer log's nudge before a prayer's time ends, expanded, on the shade's own ground: the
+     prayer's emblem beside "quest ending", its name, the streak at stake, and how much of its
+     time is left, counting down. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
+
+    <FrameLayout
+        android:layout_width="52dp"
+        android:layout_height="52dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:src="@drawable/cetele_diamond_active" />
+
+        <ImageView
+            android:id="@+id/cetele_emblem_icon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            android:tint="@color/cetele_notification_green" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/cetele_eyebrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/hind_siliguri_bold"
+            android:letterSpacing="0.2"
+            android:textColor="@color/cetele_notification_gold"
+            android:textSize="10sp" />
+
+        <TextView
+            android:id="@+id/cetele_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/hind_siliguri_bold"
+            android:maxLines="1"
+            style="@style/TextAppearance.Compat.Notification.Title"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/cetele_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:fontFamily="@font/inter_regular"
+            android:maxLines="3"
+            style="@style/TextAppearance.Compat.Notification"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:id="@+id/cetele_time_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ProgressBar
+                android:id="@+id/cetele_time_left"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="6dp"
+                android:layout_weight="1"
+                android:max="1000"
+                android:progressDrawable="@drawable/cetele_notification_progress" />
+
+            <Chronometer
+                android:id="@+id/cetele_countdown"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:countDown="true"
+                android:fontFamily="@font/inter_bold"
+                android:textColor="@color/cetele_notification_ember"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

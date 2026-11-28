@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+/.idea/appInsightsSettings.xml
+app/release/
+.kotlin/
+
+# Play Store screenshots (large generated images, kept out of git)
+/play-store/screenshots/
